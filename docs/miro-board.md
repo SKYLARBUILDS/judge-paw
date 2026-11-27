@@ -56,5 +56,5 @@ neutrals) to match the Judge Paw theme.
 
 ### Add to the board for extra credit
 - A screenshot of the live Judge Paw app pinned next to Frame 6
-- The repo link: github.com/SkylarWJY/judge-paw
+- The repo link: github.com/skylarbuilds/judge-paw
 - A "case file" example: a few sticky-note "testimonies" the app could read (stretch goal)

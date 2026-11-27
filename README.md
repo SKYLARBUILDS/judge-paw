@@ -66,7 +66,7 @@ This app wasn't hand-written — it was built with [Kiro](https://kiro.dev)'s sp
 - **Planning:** Miro Developer Platform
 - **Built with:** Kiro (AI IDE, spec-driven development)
 - **AI verdict engine:** a Node + **Claude Opus 4.8** backend powers real AI verdicts —
-  developed separately as a **[full-stack build →](https://github.com/SkylarWJY/judge-paws)**
+  developed separately as a **[full-stack build →](https://github.com/skylarbuilds/judge-paws)**
   (landing + waitlist + court app + verdict API), by Skylar.
 
 ## Try it
@@ -89,7 +89,7 @@ is verifiable in the commit history (`git shortlog -sne`).
 
 | Person | Role |
 |--------|------|
-| **Skylar** ([@SkylarWJY](https://github.com/SkylarWJY)) | **Concept & product vision** · **UI/UX design** · **landing page** · **full build** — interactive app + AI verdict engine (Node + Claude Opus 4.8, in a separate full-stack repo) · Miro planning · Kiro specs (`.kiro/specs/`) · pitch deck |
+| **Skylar** ([@SkylarWJY](https://github.com/skylarbuilds)) | **Concept & product vision** · **UI/UX design** · **landing page** · **full build** — interactive app + AI verdict engine (Node + Claude Opus 4.8, in a separate full-stack repo) · Miro planning · Kiro specs (`.kiro/specs/`) · pitch deck |
 | **Justina** | Pitch & narrative · slide design · QA testing · demo prep · team coordination |
 | **Jade** ([@dxj1031](https://github.com/dxj1031)) | Deployment & DevOps · GitHub Pages CI/CD · Miro × Kiro integration & tooling · repository setup · infra & technical coordination |
 
